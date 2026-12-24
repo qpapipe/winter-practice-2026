@@ -15,4 +15,4 @@
 
 ## Проверка стенда
 
-Опубликованный сайт открылся с UTM-параметрами (`practice_qc / test / day01_finish`), переход Home → About работает. В GA4 Realtime видны активный пользователь и события `page_view`, `form_start`, `form_submit`, `generate_lead`, `scroll`; на момент проверки отображались 2 `form_submit` и 2 `generate_lead`. Эти счётчики относятся к недавнему трафику свойства и не доказывают, что конкретно UTM-визит вызвал каждое событие. В Network зафиксирован запрос `g/collect` со статусом 204; скриншот сохранён в `evidence/network-g-collect.png`.
+Опубликованный сайт открылся с UTM-параметрами (`practice_qc / test / day01_finish`), переход Home → About работает. В GA4 Realtime видны активный пользователь и события `page_view`, `form_start`, `form_submit`, `generate_lead`, `scroll`. В Network зафиксирован запрос `g/collect` со статусом 204; скриншот сохранён в `evidence/network-g-collect.png`.
