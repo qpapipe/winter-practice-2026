@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>По району · Петербург</title>
+  <link rel="stylesheet" href="vendor/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><p>ГОРОДСКАЯ СМЕНА · ДЕНЬ 06</p><h1>По району</h1><p>Карта, кафе, поездка и погодная сетка</p></header>
+  <main>
+    <div id="map" aria-label="Карта центра Петербурга"></div>
+    <section class="controls">
+      <button id="cafes">Найти кафе у Русского музея</button>
+      <button id="route">Маршрут до Александринского театра</button>
+      <button id="weather">Посчитать холодные часы</button>
+      <output id="status" aria-live="polite">Карта готова.</output>
+    </section>
+    <section class="result"><h2>Результат</h2><pre id="result">Выберите действие.</pre></section>
+  </main>
+  <footer>Карта © OpenStreetMap contributors · Лицензия ODbL 1.0. Маршрут и погода загружаются из открытых сервисов.</footer>
+  <script src="vendor/leaflet.js"></script>
+  <script src="vendor/h3.js"></script>
+  <script src="vendor/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
