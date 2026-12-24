@@ -1,0 +1,2 @@
+scoreboard objectives add stUse minecraft.used:minecraft.carrot_on_a_stick
+scoreboard objectives add stFlyLock dummy

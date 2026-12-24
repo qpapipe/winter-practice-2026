@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:husk",
+    "minecraft:zombie",
+    "minecraft:drowned",
+    "minecraft:zombie_villager",
+    "minecraft:skeleton",
+    "minecraft:stray",
+    "minecraft:bogged",
+    "minecraft:wither_skeleton",
+    "minecraft:creeper",
+    "minecraft:spider",
+    "minecraft:cave_spider",
+    "minecraft:witch",
+    "minecraft:pillager",
+    "minecraft:vindicator",
+    "minecraft:evoker",
+    "minecraft:silverfish",
+    "minecraft:endermite",
+    "minecraft:piglin",
+    "minecraft:piglin_brute",
+    "minecraft:blaze",
+    "minecraft:breeze"
+  ]
+}

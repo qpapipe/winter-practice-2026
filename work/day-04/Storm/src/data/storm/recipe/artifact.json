@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "ACA",
+    " F "
+  ],
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "F": "minecraft:feather",
+    "C": {
+      "fabric:type": "fabric:custom_data",
+      "base": "minecraft:echo_shard",
+      "nbt": {
+        "storm": "core"
+      }
+    }
+  },
+  "result": {
+    "id": "minecraft:carrot_on_a_stick",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "storm:artifact",
+      "minecraft:custom_name": "{\"text\":\"Печать ветра\",\"color\":\"green\",\"italic\":false}",
+      "minecraft:custom_data": {
+        "storm": "artifact"
+      }
+    }
+  }
+}

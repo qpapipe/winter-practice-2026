@@ -1,0 +1,26 @@
+# Окружность радиусом три блока. Игрок может уйти из неё до разряда.
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~ ~0.16 ~3 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~0.776 ~0.16 ~2.898 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~1.5 ~0.16 ~2.598 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~2.121 ~0.16 ~2.121 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~2.598 ~0.16 ~1.5 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~2.898 ~0.16 ~0.776 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~3 ~0.16 ~ 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~2.898 ~0.16 ~-0.776 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~2.598 ~0.16 ~-1.5 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~2.121 ~0.16 ~-2.121 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~1.5 ~0.16 ~-2.598 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~0.776 ~0.16 ~-2.898 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~ ~0.16 ~-3 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-0.776 ~0.16 ~-2.898 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-1.5 ~0.16 ~-2.598 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-2.121 ~0.16 ~-2.121 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-2.598 ~0.16 ~-1.5 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-2.898 ~0.16 ~-0.776 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-3 ~0.16 ~ 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-2.898 ~0.16 ~0.776 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-2.598 ~0.16 ~1.5 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-2.121 ~0.16 ~2.121 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-1.5 ~0.16 ~2.598 0 0 0 0 1 force
+particle minecraft:dust{color:[1.0,0.22,0.02],scale:1.55} ~-0.776 ~0.16 ~2.898 0 0 0 0 1 force
+particle minecraft:electric_spark ~ ~0.2 ~ 0.6 0.15 0.6 0.01 3 force

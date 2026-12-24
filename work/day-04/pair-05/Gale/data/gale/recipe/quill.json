@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    "FAF",
+    " G "
+  ],
+  "key": {
+    "F": "minecraft:feather",
+    "A": "minecraft:slime_ball",
+    "G": "minecraft:gold_nugget"
+  },
+  "result": {
+    "id": "minecraft:feather",
+    "count": 1,
+    "components": {
+      "minecraft:item_model": "gale:quill",
+      "minecraft:custom_name": "{\"text\":\"Перо курьера\",\"color\":\"aqua\",\"italic\":false}",
+      "minecraft:custom_data": {
+        "gale": "quill"
+      }
+    }
+  }
+}

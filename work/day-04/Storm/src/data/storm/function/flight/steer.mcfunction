@@ -1,0 +1,2 @@
+execute if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{type_specific:{type:"minecraft:player",input:{forward:true,sprint:false}}}} on vehicle positioned as @s positioned ^ ^ ^0.22 rotated ~ 0 run function storm:flight/check
+execute if predicate {condition:"minecraft:entity_properties",entity:"this",predicate:{type_specific:{type:"minecraft:player",input:{forward:true,sprint:true}}}} on vehicle positioned as @s positioned ^ ^ ^0.44 rotated ~ 0 run function storm:flight/check

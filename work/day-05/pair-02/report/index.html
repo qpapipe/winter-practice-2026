@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сессии фокуса</title>
+  <link rel="stylesheet" href="report.css">
+  <script defer src="report.js"></script>
+</head>
+<body>
+  <main>
+    <header><p class="eyebrow">ЛИЧНЫЙ ОТЧЁТ · CSV</p><h1>Минуты работы</h1><p>Длительность завершённых рабочих сессий по дням.</p></header>
+    <section class="controls" aria-label="Загрузка данных">
+      <button id="demo">Учебные данные</button>
+      <label class="file">Открыть CSV<input id="file" type="file" accept=".csv,text/csv"></label>
+      <a href="focus.csv" download>Скачать пример</a>
+    </section>
+    <p id="status" role="status">Выбери учебные данные или свой CSV.</p>
+    <section id="summary" class="summary" aria-live="polite"></section>
+    <section id="chart" class="chart" aria-label="Минуты по дням"></section>
+    <footer>Файл обрабатывается в этой вкладке. Значения сводятся по дате.</footer>
+  </main>
+</body>
+</html>

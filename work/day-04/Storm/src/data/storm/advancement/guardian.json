@@ -1,0 +1,26 @@
+{
+  "criteria": {
+    "defeat_keeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:husk",
+          "nbt": "{Tags:[\"storm.boss\",\"storm.enemy\"]}",
+          "distance": {
+            "absolute": {
+              "max": 40
+            }
+          }
+        },
+        "killing_blow": {
+          "source_entity": {
+            "type": "minecraft:player"
+          }
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "storm:boss/win"
+  }
+}

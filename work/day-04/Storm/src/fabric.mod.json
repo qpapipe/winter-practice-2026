@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "storm_workshop",
+  "version": "1.1.0",
+  "name": "Легенды забытого мира",
+  "description": "Ковёр, молот, Хранитель бури и печать ветра. Зимняя академия РПО.",
+  "environment": "*",
+  "icon": "assets/storm/textures/item/carpet.png",
+  "depends": {
+    "fabricloader": ">=0.16.9",
+    "fabric-api": "*",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
